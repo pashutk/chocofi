@@ -1,0 +1,198 @@
+(footprint "MSK12C01"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "2-position switch, horizontal saide")
+	(property "Reference" "SW1"
+		(at 0 0.762 180)
+		(layer "Dwgs.User")
+		(uuid "b126a714-1883-48a5-9361-aee374e3fb23")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_SPDT"
+		(at 0 -3.302 180)
+		(layer "Dwgs.User")
+		(uuid "3c972394-826b-46a6-9d47-341630b24ab3")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a5a55e21-9296-45d0-9e7d-0ea1703411ec")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8ca8660-2bc2-426b-be0d-3c9f455d6142")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.3 -1.35)
+		(end 3.3 -1.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f0b3908-b1ea-447a-87e4-22ddcfaee572")
+	)
+	(fp_line
+		(start -3.3 1.35)
+		(end -3.3 -1.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bd9a18c7-ebb8-430f-80e2-eb0bfca465d4")
+	)
+	(fp_line
+		(start -1.5 1.35)
+		(end -1.5 2.85)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3c6d2464-d2db-478f-aecb-e4a24f04ce7b")
+	)
+	(fp_line
+		(start -1.5 2.85)
+		(end -0.2 2.85)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1dca1fdd-6a70-465d-ab8e-73dc0f199579")
+	)
+	(fp_line
+		(start -0.2 1.35)
+		(end -0.2 2.85)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "639a1566-ae10-478e-bbca-70481275ed4b")
+	)
+	(fp_line
+		(start 3.3 -1.35)
+		(end 3.3 1.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4cade8a3-9701-44a4-9a69-5d755813f46d")
+	)
+	(fp_line
+		(start 3.3 1.35)
+		(end -3.3 1.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b878db9-3215-4891-a8fc-bf0af47b90b3")
+	)
+	(pad "" np_thru_hole circle
+		(at -1.5 0)
+		(size 0.9 0.9)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(clearance 0.2)
+		(uuid "c07b4a86-5ee2-45c3-a14f-6665784ce2a1")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.5 0)
+		(size 0.9 0.9)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(clearance 0.2)
+		(uuid "86b49f76-3d36-4ca2-b97e-66bd383f6f29")
+	)
+	(pad "1" smd rect
+		(at -2.25 -2)
+		(size 0.9 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cd7dcac0-fa65-4bf1-be97-6b8cd1f0a740")
+	)
+	(pad "2" smd rect
+		(at 0.75 -2)
+		(size 0.9 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0afb9709-e537-4c76-a1b5-85773c67ee9e")
+	)
+	(pad "3" smd rect
+		(at 2.25 -2)
+		(size 0.9 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "399e2012-463f-4810-ae43-00a909a814f1")
+	)
+	(pad "H" smd rect
+		(at -3.85 -1.05)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 2)
+		(uuid "8f2e1219-5b31-48d3-b16f-eb2bad4aa6f0")
+	)
+	(pad "H" smd rect
+		(at -3.85 1.05)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 2)
+		(uuid "4ad6aa00-23f4-4870-b4a4-d67f7735ba0c")
+	)
+	(pad "H" smd rect
+		(at 3.85 -1.05)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 2)
+		(uuid "6d7b7135-1791-4cc4-8ce1-92c7ded63392")
+	)
+	(pad "H" smd rect
+		(at 3.85 1.05)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 2)
+		(uuid "db587564-0ad8-4b5a-8cc7-1d65821c01e3")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_SYMBOL_DIR}/3D/Buttons_Switches/Switch SPDT MSK12C01.STEP"
+		(offset
+			(xyz 0 -1.3 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)
